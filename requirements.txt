@@ -1,0 +1,7 @@
+numpy>=1.24
+pandas>=2.0
+
+# Optional extras:
+#   pip install anthropic   # enables the LLM-backed idea generator (idea_engine="hybrid"/"llm")
+#   pip install yfinance    # enables market_data.real.YFinanceMarketProvider
+#   pip install pytest      # to run the test suite
