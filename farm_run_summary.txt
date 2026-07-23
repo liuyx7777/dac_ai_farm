@@ -1,0 +1,108 @@
+
+=== Generation 1 ===
+survival bar: 0.350
+population: 12  survivors: 5  deaths: 7  submitted-to-platform: 0
+agent       idea        template              market                horizon     score  result
+agent-000004idea-000008 momentum              commodity_future      weekly      0.486  SURVIVE
+agent-000001idea-000002 mean_reversion        single_stock          weekly      0.376  SURVIVE
+agent-000009idea-000017 volatility_breakout   crypto_major          weekly      0.372  SURVIVE
+agent-000011idea-000022 pairs_relative_value  equity_pair_spread    daily       0.359  SURVIVE
+agent-000005idea-000010 mean_reversion        equity_index          weekly      0.358  SURVIVE
+agent-000007idea-000014 vol_target_allocation commodity_future      daily       0.321  die
+agent-000008idea-000015 vol_risk_premium      equity_vol_carry      intraday    0.312  die
+agent-000012idea-000023 vol_risk_premium      equity_vol_carry      intraday    0.309  die
+agent-000006idea-000011 vol_risk_premium      equity_vol_carry      daily       0.307  die
+agent-000010idea-000020 volatility_breakout   equity_index          weekly      0.295  die
+agent-000002idea-000004 mean_reversion        single_stock          weekly      0.264  die
+agent-000003idea-000005 volatility_breakout   crypto_major          weekly      0.246  die
+
+=== Generation 2 ===
+survival bar: 0.354
+population: 12  survivors: 6  deaths: 6  submitted-to-platform: 1
+agent       idea        template              market                horizon     score  result
+agent-000016idea-000040 momentum              commodity_future      daily       0.576  SURVIVE
+agent-000019idea-000046 momentum              commodity_future      weekly      0.517  SURVIVE
+agent-000013idea-000034 momentum              single_stock          weekly      0.474  SURVIVE
+agent-000004idea-000030 momentum              commodity_future      weekly      0.424  SURVIVE
+agent-000017idea-000041 momentum              single_stock          weekly      0.364  SURVIVE
+agent-000001idea-000032 mean_reversion        single_stock          daily       0.358  SURVIVE
+agent-000018idea-000044 mean_reversion        equity_index          weekly      0.351  die
+agent-000020idea-000047 momentum              commodity_future      daily       0.335  die
+agent-000021idea-000050 vol_risk_premium      rates_vol_carry       daily       0.292  die
+agent-000014idea-000036 vol_target_allocation single_stock          weekly      0.289  die
+agent-000022idea-000051 vol_risk_premium      equity_vol_carry      intraday    0.275  die
+agent-000015idea-000037 mean_reversion        single_stock          weekly      0.233  die
+
+=== Generation 3 ===
+survival bar: 0.384
+population: 12  survivors: 4  deaths: 8  submitted-to-platform: 0
+agent       idea        template              market                horizon     score  result
+agent-000016idea-000053 momentum              commodity_future      daily       0.542  SURVIVE
+agent-000025idea-000066 momentum              commodity_future      weekly      0.474  SURVIVE
+agent-000023idea-000062 momentum              commodity_future      weekly      0.463  SURVIVE
+agent-000019idea-000059 momentum              commodity_future      weekly      0.437  SURVIVE
+agent-000026idea-000068 momentum              commodity_future      intraday    0.326  die
+agent-000029idea-000073 momentum              commodity_future      weekly      0.319  die
+agent-000030idea-000075 momentum              commodity_future      weekly      0.315  die
+agent-000027idea-000070 momentum              commodity_future      weekly      0.289  die
+agent-000028idea-000072 momentum              commodity_future      weekly      0.248  die
+agent-000031idea-000077 mean_reversion        rates_future          intraday    0.240  die
+agent-000024idea-000063 momentum              equity_index          daily       0.217  die
+agent-000032idea-000080 pairs_relative_value  fx_pair_spread        weekly      0.188  die
+
+=== Generation 4 ===
+survival bar: 0.384
+population: 12  survivors: 3  deaths: 9  submitted-to-platform: 1
+agent       idea        template              market                horizon     score  result
+agent-000035idea-000092 momentum              single_stock          daily       0.585  SURVIVE
+agent-000033idea-000087 vol_target_allocation commodity_future      daily       0.460  SURVIVE
+agent-000041idea-000103 momentum              commodity_future      daily       0.408  SURVIVE
+agent-000037idea-000096 vol_target_allocation commodity_future      daily       0.327  die
+agent-000038idea-000098 momentum              commodity_future      daily       0.324  die
+agent-000016idea-000081 momentum              commodity_future      daily       0.268  die
+agent-000039idea-000099 mean_reversion        commodity_future      daily       0.255  die
+agent-000034idea-000090 momentum              rates_future          daily       0.243  die
+agent-000036idea-000093 momentum              commodity_future      intraday    0.230  die
+agent-000043idea-000107 pairs_relative_value  commodity_pair_spread intraday    0.230  die
+agent-000040idea-000101 vol_target_allocation commodity_future      daily       0.223  die
+agent-000042idea-000106 vol_risk_premium      equity_vol_carry      intraday    0.213  die
+
+=== Generation 5 ===
+survival bar: 0.504 (STRESS TEST)
+population: 12  survivors: 1  deaths: 11  submitted-to-platform: 1
+agent       idea        template              market                horizon     score  result
+agent-000051idea-000130 momentum              single_stock          daily       0.608  SURVIVE
+agent-000052idea-000132 momentum              rates_future          daily       0.474  die
+agent-000035idea-000109 momentum              single_stock          intraday    0.406  die
+agent-000050idea-000128 momentum              single_stock          daily       0.390  die
+agent-000047idea-000122 momentum              commodity_future      daily       0.310  die
+agent-000049idea-000125 momentum              single_stock          daily       0.305  die
+agent-000046idea-000119 momentum              single_stock          daily       0.304  die
+agent-000054idea-000135 vol_target_allocation rates_future          intraday    0.252  die
+agent-000045idea-000118 momentum              single_stock          intraday    0.246  die
+agent-000044idea-000115 mean_reversion        single_stock          daily       0.241  die
+agent-000053idea-000133 momentum              equity_index          intraday    0.223  die
+agent-000048idea-000123 momentum              single_stock          daily       0.216  die
+
+=== Generation 6 ===
+survival bar: 0.414
+population: 12  survivors: 1  deaths: 11  submitted-to-platform: 0
+agent       idea        template              market                horizon     score  result
+agent-000061idea-000155 momentum              single_stock          weekly      0.514  SURVIVE
+agent-000057idea-000148 momentum              single_stock          daily       0.407  die
+agent-000055idea-000144 momentum              single_stock          daily       0.361  die
+agent-000065idea-000164 vol_target_allocation commodity_future      weekly      0.353  die
+agent-000063idea-000159 vol_target_allocation single_stock          daily       0.316  die
+agent-000060idea-000153 momentum              single_stock          daily       0.298  die
+agent-000051idea-000141 momentum              single_stock          weekly      0.276  die
+agent-000059idea-000151 volatility_breakout   single_stock          daily       0.256  die
+agent-000064idea-000162 momentum              crypto_major          intraday    0.243  die
+agent-000058idea-000150 momentum              single_stock          daily       0.240  die
+agent-000062idea-000158 momentum              rates_future          daily       0.237  die
+agent-000056idea-000145 momentum              single_stock          daily       0.229  die
+
+=== Farm run complete: 6 generations, 72 ideas tested, current survival bar 0.414 ===
+Ideas handed off to the platform for Risk/Execution/Audit review: 3
+  gen  5  momentum               single_stock           daily      score=0.608  Descendant of idea-000092 (momentum): simplified toward fewer effective degrees of freedom: {'lookback': 66, 'threshold': 0.02389510681925254}.
+  gen  4  momentum               single_stock           daily      score=0.585  Descendant of idea-000053 (momentum): re-tested the same rule on a new market: single_stock.
+  gen  2  momentum               commodity_future       daily      score=0.576  Descendant of idea-000008 (momentum): re-tested the same rule on a new time horizon: daily.
